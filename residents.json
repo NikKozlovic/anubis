@@ -94,7 +94,6 @@
   },
   {
     "name": "GSMN",
-    "enabled": true,
     "images": [
       "https://res.cloudinary.com/ddsdep1oj/image/upload/w_800,q_auto/v1776889870/DSC07292_zxppmf.webp",
       "https://res.cloudinary.com/ddsdep1oj/image/upload/w_800,q_auto/v1776980726/DSC07500_ehsvfy.webp",

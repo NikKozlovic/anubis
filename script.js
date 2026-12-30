@@ -256,9 +256,6 @@ document.addEventListener('DOMContentLoaded', () => {
       '<a class="logo" href="' + homePath + '">' +
       '<img src="Media/Logo/logo.png" alt="Logo">' +
       '</a>' +
-      '<a class="logo-wordmark" href="' + homePath + '">' +
-      '<img src="Media/Icones/frontANUBIS.svg" alt="Anubis Underground" class="logo-wordmark-img">' +
-      '</a>' +
       '<div class="socials" aria-hidden="false"></div>' +
       '<div class="menu-toggle" id="menu-toggle" aria-label="Open menu"></div>' +
       '<div class="menu" id="menu"></div>' +

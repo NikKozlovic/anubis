@@ -201,11 +201,9 @@
         console.warn('Could not load agency.json, continuing without agency artists.', e);
       }
 
-      const activeResidents = residents.filter(res => res.enabled !== false);
-
       // Build resident cards in the grid
       const grid = document.querySelector('.residents-grid');
-      activeResidents.forEach(res => {
+      residents.forEach(res => {
         const card = document.createElement('div');
         card.className = 'resident';
         const imagesHTML = res.images.map((src, i) =>
@@ -231,7 +229,7 @@
       // Build booking form checkboxes
       const checkboxGroup = document.getElementById('artist-checkboxes');
       if (checkboxGroup) {
-        activeResidents.forEach(res => {
+        residents.forEach(res => {
           const id = res.name.toLowerCase();
           const item = document.createElement('div');
           item.className = 'checkbox-item';
@@ -269,7 +267,7 @@
       const instagram = {};
       const soundcloud = {};
       const tiktok = {};
-      activeResidents.forEach(res => {
+      residents.forEach(res => {
         bios[res.name] = res.bio;
         instagram[res.name] = res.instagram || '#';
         soundcloud[res.name] = res.soundcloud || '#';
